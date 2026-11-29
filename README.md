@@ -1,5 +1,5 @@
-Mohit Hingase
-mohithingase04@gmail.com
+Ashutosh Thakare
+ashutoshthakare04@gmail.com
 Video: <PASTE-UNLISTED-VIDEO-LINK-HERE>
 Run: `python checker.py <path-to-data-pack>`
 
