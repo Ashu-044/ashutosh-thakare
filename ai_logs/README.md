@@ -1,3 +1,3 @@
-Exports of every AI chat used for this assignment, unedited, from the first prompt on.
+Complete, unedited exports of the AI chats used for this assignment.
 
-- claude_chat_<date>.pdf / share link: <add>
+- gemini_chat.pdf – Gemini chat
