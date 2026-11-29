@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+# the data pack must NOT be committed
+ridgeline_data_pack*/
+*.zip
+data/
+gps/
+stations.csv
+maintenance_log.md
