@@ -1,5 +1,5 @@
 Ashutosh Thakare
-ashutoshthakare04@fmail.com
+ashutoshthakare04@gmail.com
 Video: <PASTE-UNLISTED-VIDEO-LINK-HERE>
 Run: `python checker.py <path-to-data-pack>`
 
