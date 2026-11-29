@@ -1,10 +1,7 @@
-Ashutosh Thakare
-ashutoshthakare04@gmail.com
-
-Video: https://drive.google.com/file/d/1SnkzlZQnDXcXX7fny-KBovVXJpV-IxId/view?usp=sharing
-
+Ashutosh Thakare\
+ashutoshthakare04@gmail.com\
+Video: https://drive.google.com/file/d/1SnkzlZQnDXcXX7fny-KBovVXJpV-IxId/view?usp=sharing\
 Run: `python checker.py <path-to-data-pack>`
-
 # Ridgeline network checker
 
 Reads a data pack (`stations.csv`, `data/Sxx.csv`, `gps/Sxx.nmea`, optional `maintenance_log.md`) and writes `flags.csv` into the folder you run it from. It needs Python 3.10 or newer with `pandas` and `numpy` (`pip install pandas numpy`). It takes about 7 seconds on the 8-station pack.
